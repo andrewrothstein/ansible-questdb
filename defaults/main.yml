@@ -1,8 +1,8 @@
 ---
 # defaults file for questdb
-questdb_ver: 5.0.2
+questdb_ver: 10.2.0
 questdb_os: linux
-questdb_arch: amd64
+questdb_arch: x86-64
 questdb_mirror: https://github.com/questdb/questdb/releases/download
 questdb_parent_install_dir: /usr/local
 questdb_checksums:
@@ -15,3 +15,135 @@ questdb_checksums:
     osx-amd64: sha256:dac04448426b2a09e25f3263060c9c45124cc47d9ccc861e8ed30ecce9f304df
     # https://github.com/questdb/questdb/releases/download/5.0.2/questdb-5.0.2-rt-windows-amd64.tar.gz
     windows-amd64: sha256:2786c75709951a8f3e9b07f066acbd7aaca2cc4a33eb05affe01feca2a1ca85e
+  '5.0.6.1':
+    # https://github.com/questdb/questdb/releases/download/5.0.6.1/questdb-5.0.6.1-rt-freebsd-amd64.tar.gz
+    freebsd-amd64: sha256:b876046ce913fcce293451a8e2e0ce0999e1d74a9e0c635268d7097bc0cef2f9
+    # https://github.com/questdb/questdb/releases/download/5.0.6.1/questdb-5.0.6.1-rt-linux-amd64.tar.gz
+    linux-amd64: sha256:0332b111f36ae8a6bba081e09f9d6e78bd71d948c6a43f82e78ab3d491a84a5c
+    # https://github.com/questdb/questdb/releases/download/5.0.6.1/questdb-5.0.6.1-rt-windows-amd64.tar.gz
+    windows-amd64: sha256:c52d0c86268e60aedff35cf2d83159268f36a1e0ef512eadd7c312f5772f4521
+  '6.0.9':
+    # https://github.com/questdb/questdb/releases/download/6.0.9/questdb-6.0.9-rt-linux-amd64.tar.gz
+    linux-amd64: sha256:d0640e4d1e39ed6c9a6fed773c45b117e33e4b4a38926d2b346e23b2029e4a33
+    # https://github.com/questdb/questdb/releases/download/6.0.9/questdb-6.0.9-rt-windows-amd64.tar.gz
+    windows-amd64: sha256:f6e3d15bd514c9e6dc3ca9c16b235a2c6a4db90641af52eaca04eb848198d70f
+  '6.1.3':
+    # https://github.com/questdb/questdb/releases/download/6.1.3/questdb-6.1.3-rt-linux-amd64.tar.gz
+    linux-amd64: sha256:6ef6a7b28d4c6d54fc088a6bf8b97327e183150fe343ab04800653fe29b300fb
+    # https://github.com/questdb/questdb/releases/download/6.1.3/questdb-6.1.3-rt-windows-amd64.tar.gz
+    windows-amd64: sha256:793f5f86d79e211eca2c7f3e53cfa1bdde70facb312c1456ef364dfd7690987c
+  '6.2.1':
+    # https://github.com/questdb/questdb/releases/download/6.2.1/questdb-6.2.1-rt-linux-amd64.tar.gz
+    linux-amd64: sha256:37e05fcb30a4359c940c220dff68581d97e6e76c80f986f8cba3d95bad413a00
+    # https://github.com/questdb/questdb/releases/download/6.2.1/questdb-6.2.1-rt-windows-amd64.tar.gz
+    windows-amd64: sha256:d4755f86070d620415ccc1310a7432c49ef54113120c6690cde38a3c21001786
+  '6.3.1':
+    # https://github.com/questdb/questdb/releases/download/6.3.1/questdb-6.3.1-rt-linux-amd64.tar.gz
+    linux-amd64: sha256:2ca80a0fa7d3a82baac5c4d63b039a1da452420fab768647e21c12246ec4261c
+    # https://github.com/questdb/questdb/releases/download/6.3.1/questdb-6.3.1-rt-windows-amd64.tar.gz
+    windows-amd64: sha256:4c680274abd779612243ffdd53fa4aef67a1a16e00872f043f47d6566bb5f724
+  '6.4.3':
+    # https://github.com/questdb/questdb/releases/download/6.4.3/questdb-6.4.3-rt-linux-amd64.tar.gz
+    linux-amd64: sha256:cac6d8525051aa4d84ff72b06521916319dcbb563536b5ab8d60042c0a3e0286
+    # https://github.com/questdb/questdb/releases/download/6.4.3/questdb-6.4.3-rt-windows-amd64.tar.gz
+    windows-amd64: sha256:c89a7be7dcc50b9fbae080052c9f4f96a44c584bfecad977c216d0206fcc1bef
+  '6.5.5':
+    # https://github.com/questdb/questdb/releases/download/6.5.5/questdb-6.5.5-rt-linux-amd64.tar.gz
+    linux-amd64: sha256:cb02f263f4db9e2ba496602e410aace6405512f98c500d31973a218bdfd9948c
+    # https://github.com/questdb/questdb/releases/download/6.5.5/questdb-6.5.5-rt-windows-amd64.tar.gz
+    windows-amd64: sha256:79f0da66d881232710d8c35ab338b48c00b8c0a00c3f71074f9504205abbb0ea
+  '6.6.1':
+    # https://github.com/questdb/questdb/releases/download/6.6.1/questdb-6.6.1-rt-linux-amd64.tar.gz
+    linux-amd64: sha256:6460d6350c1270507423fc2a5b85ca6a7365b8b05eff62ec7d4a61e84940b153
+    # https://github.com/questdb/questdb/releases/download/6.6.1/questdb-6.6.1-rt-windows-amd64.tar.gz
+    windows-amd64: sha256:70fe8eb4ccbe0d9eb1154e7fa834470e1a592ef24f80172f2abd29de8b02fe9c
+  '6.7':
+    # https://github.com/questdb/questdb/releases/download/6.7/questdb-6.7-rt-linux-amd64.tar.gz
+    linux-amd64: sha256:53ce86315cd2116329361e870e6cfcbab50f4b116011c25361ef0077fe1997b5
+    # https://github.com/questdb/questdb/releases/download/6.7/questdb-6.7-rt-windows-amd64.tar.gz
+    windows-amd64: sha256:33aa7c8cdfdfb85215325aabfce0d78b07fd729735d450f2ea97f76b427257c1
+  '7.0.1':
+    # https://github.com/questdb/questdb/releases/download/7.0.1/questdb-7.0.1-rt-linux-amd64.tar.gz
+    linux-amd64: sha256:f1f594307e6d7c912c6280f187d6426af164feedb435a8f6d884e773210ec9cb
+    # https://github.com/questdb/questdb/releases/download/7.0.1/questdb-7.0.1-rt-windows-amd64.tar.gz
+    windows-amd64: sha256:830df9d16e3a015fefe07159bccba3f2f22e0e360c8632b0a121ad475d301e29
+  '7.1.3':
+    # https://github.com/questdb/questdb/releases/download/7.1.3/questdb-7.1.3-rt-linux-amd64.tar.gz
+    linux-amd64: sha256:9475859d0dc21e0c403a58aa9bda3912c075d83d2b843effc78905f13daa623d
+    # https://github.com/questdb/questdb/releases/download/7.1.3/questdb-7.1.3-rt-windows-amd64.tar.gz
+    windows-amd64: sha256:74aedf892383251061e8ee81dddea933078e1cb6e693df27440452c258e6e62c
+  '7.2.1':
+    # https://github.com/questdb/questdb/releases/download/7.2.1/questdb-7.2.1-rt-linux-amd64.tar.gz
+    linux-amd64: sha256:4dad3f5f8ad100fb4e87c9367d676a44bb65be328772dd36318f921e5927a807
+    # https://github.com/questdb/questdb/releases/download/7.2.1/questdb-7.2.1-rt-windows-amd64.tar.gz
+    windows-amd64: sha256:846127803d8ac2369339ec80080fe446ebf26c17394077b214099072073a31e6
+  '7.3.10':
+    # https://github.com/questdb/questdb/releases/download/7.3.10/questdb-7.3.10-rt-linux-amd64.tar.gz
+    linux-amd64: sha256:ce3a9c964dd1ab5bd8ab49a537b9a0639b0538fcefa718b7809667393e869767
+    # https://github.com/questdb/questdb/releases/download/7.3.10/questdb-7.3.10-rt-windows-amd64.tar.gz
+    windows-amd64: sha256:29a8bd817f8b581e23ab952d9acc0d20b6d5addd95e9d82854d0c461324a0597
+  '7.4.2':
+    # https://github.com/questdb/questdb/releases/download/7.4.2/questdb-7.4.2-rt-linux-amd64.tar.gz
+    linux-amd64: sha256:fcfe3ba321749c095ef05b69182308bb0feaded4db2697c5735f6d9a855f2a41
+    # https://github.com/questdb/questdb/releases/download/7.4.2/questdb-7.4.2-rt-windows-amd64.tar.gz
+    windows-amd64: sha256:3b93ea1f5484c6cf7f40971b8d219ee6ec40db5231a79f78282913aeecf66249
+  '8.0.3':
+    # https://github.com/questdb/questdb/releases/download/8.0.3/questdb-8.0.3-rt-linux-amd64.tar.gz
+    linux-amd64: sha256:1a253aa431164872e56136a3365ffa13b1e868cd0d94103c37b327889e512bad
+    # https://github.com/questdb/questdb/releases/download/8.0.3/questdb-8.0.3-rt-windows-amd64.tar.gz
+    windows-amd64: sha256:ac5ac6db8b0880ff2f2841c443785b27a111460adfd74c59d48034e2dbe092fe
+  '8.1.4':
+    # https://github.com/questdb/questdb/releases/download/8.1.4/questdb-8.1.4-rt-linux-x86-64.tar.gz
+    linux-x86-64: sha256:4c78050a307e587ddcb0319d279c73b858a3355715b5b350626ee5029fc9b1e4
+    # https://github.com/questdb/questdb/releases/download/8.1.4/questdb-8.1.4-rt-windows-x86-64.tar.gz
+    windows-x86-64: sha256:a84700826f23c85a18310d4c703c05f50e5e2823119be33452d49d61a0937d2c
+  '8.2.3':
+    # https://github.com/questdb/questdb/releases/download/8.2.3/questdb-8.2.3-rt-linux-x86-64.tar.gz
+    linux-x86-64: sha256:02bcd8f9ffd3843068febdba1eac106191e85852e19ab1dc27ee312c49e84744
+    # https://github.com/questdb/questdb/releases/download/8.2.3/questdb-8.2.3-rt-windows-x86-64.tar.gz
+    windows-x86-64: sha256:830a50def48e389f5fa22047ae9af254414e4fe5869bbaa0222b02bfdac2fcce
+  '8.3.3':
+    # https://github.com/questdb/questdb/releases/download/8.3.3/questdb-8.3.3-rt-linux-x86-64.tar.gz
+    linux-x86-64: sha256:af8f8bd96e3670887559658bd9f8c4b1312e4dc8074b51843db20f9d19dde4a2
+    # https://github.com/questdb/questdb/releases/download/8.3.3/questdb-8.3.3-rt-windows-x86-64.tar.gz
+    windows-x86-64: sha256:b643f2289cc766d1901a5fdbce8a5f58efc25cdc7fd89d43276582f156fc6adb
+  '9.0.3':
+    # https://github.com/questdb/questdb/releases/download/9.0.3/questdb-9.0.3-rt-linux-x86-64.tar.gz
+    linux-x86-64: sha256:d60e850b5bb8053c5c07b5d811c4c8e1ae78054237146359e53be86c15afee36
+    # https://github.com/questdb/questdb/releases/download/9.0.3/questdb-9.0.3-rt-windows-x86-64.tar.gz
+    windows-x86-64: sha256:d6be7d268285070a27f110bc1715c727d2160f88c37040536766a0dad2e8b453
+  '9.1.1':
+    # https://github.com/questdb/questdb/releases/download/9.1.1/questdb-9.1.1-rt-linux-x86-64.tar.gz
+    linux-x86-64: sha256:2a947a8b3e65376495e748d54513ac29141b607fe323bc2a21a20a88c16b695c
+    # https://github.com/questdb/questdb/releases/download/9.1.1/questdb-9.1.1-rt-windows-x86-64.tar.gz
+    windows-x86-64: sha256:21bd8e91bfe481500a686505fe8c4276db2008283d67c9a64aa1db34d00fcfb7
+  '9.2.3':
+    # https://github.com/questdb/questdb/releases/download/9.2.3/questdb-9.2.3-rt-linux-x86-64.tar.gz
+    linux-x86-64: sha256:1aa5edf97864b486a944f29dd7492d9cce4fd484e7f60799e8f6d9f566fa620c
+    # https://github.com/questdb/questdb/releases/download/9.2.3/questdb-9.2.3-rt-windows-x86-64.tar.gz
+    windows-x86-64: sha256:93164bfbe3a710c5f64dbc58bd7454c9b0c58fb144a0e2a0bdcaae7198feb279
+  '9.3.5':
+    # https://github.com/questdb/questdb/releases/download/9.3.5/questdb-9.3.5-rt-linux-x86-64.tar.gz
+    linux-x86-64: sha256:83fb995f175716628c58564426be9f055c35ea218ad3d399e2ceb3e7ec7be028
+    # https://github.com/questdb/questdb/releases/download/9.3.5/questdb-9.3.5-rt-windows-x86-64.tar.gz
+    windows-x86-64: sha256:d42e9aaf6c1577f0eea39cedccdce623f52b7d368379f318b6ab988a722f0bc4
+  '9.4.3':
+    # https://github.com/questdb/questdb/releases/download/9.4.3/questdb-9.4.3-rt-linux-x86-64.tar.gz
+    linux-x86-64: sha256:2324f5920d6476843df6c35ad975bed18bba10f3459f67fd243f48f15e438cd5
+    # https://github.com/questdb/questdb/releases/download/9.4.3/questdb-9.4.3-rt-windows-x86-64.tar.gz
+    windows-x86-64: sha256:ff8e0cade90559720c78660e1391b9dc95ec0d365dac496c00212ff3095d40f5
+  '10.0.1':
+    # https://github.com/questdb/questdb/releases/download/10.0.1/questdb-10.0.1-rt-linux-x86-64.tar.gz
+    linux-x86-64: sha256:38a736c253c3ac4c795aca1db35d6bf6f479e2788fcd88b9001693844682db86
+    # https://github.com/questdb/questdb/releases/download/10.0.1/questdb-10.0.1-rt-windows-x86-64.tar.gz
+    windows-x86-64: sha256:e8ea640e3e68a70a700cdf0a05f60e374efa33d6ed2399be8e4a70677a98d092
+  '10.1.0':
+    # https://github.com/questdb/questdb/releases/download/10.1.0/questdb-10.1.0-rt-linux-x86-64.tar.gz
+    linux-x86-64: sha256:567994861a032bd939588ed207e4f074db975c74ea5386cd2e01c8d68136b244
+    # https://github.com/questdb/questdb/releases/download/10.1.0/questdb-10.1.0-rt-windows-x86-64.tar.gz
+    windows-x86-64: sha256:7abd62fa6189614bbc7198e28f7f4c31b063f3856e47b499aeb5a0afcca049d6
+  '10.2.0':
+    # https://github.com/questdb/questdb/releases/download/10.2.0/questdb-10.2.0-rt-linux-x86-64.tar.gz
+    linux-x86-64: sha256:2548a01aed2b30cb67aaa78f1bcbb49b507c36f9f44b7d39f31e5fce7268ad3a
+    # https://github.com/questdb/questdb/releases/download/10.2.0/questdb-10.2.0-rt-windows-x86-64.tar.gz
+    windows-x86-64: sha256:22bb3cbb78b9700dd942fb0f0f989c9708092f49a8c52f23068dbc29b2374d72
