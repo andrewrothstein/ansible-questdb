@@ -10,33 +10,32 @@ galaxy_info:
     - name: Alpine
       versions:
         - all
-    - name: Archlinux
+    - name: ArchLinux
       versions:
         - all
     - name: Debian
       versions:
-        - buster
-        - stretch
+        - bookworm
+        - trixie
     - name: EL
       versions:
-        - 7
-        - 8
+        - '10'
+        - '9'
     - name: Fedora
       versions:
-        - 31
-        - 32
-    - name: Gentoo
+        - all
+    - name: Kali
       versions:
         - all
     - name: Ubuntu
       versions:
-        - bionic
-        - focal
-        - xenial
+        - jammy
+        - noble
+        - resolute
   galaxy_tags:
     - development
   role_name: questdb
-
+  namespace: andrewrothstein
 dependencies:
   - role: andrewrothstein.unarchive-deps
     version: v1.1.5
