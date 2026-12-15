@@ -1,6 +1,6 @@
 ---
 # defaults file for questdb
-questdb_ver: 10.2.0
+questdb_ver: 10.3.0
 questdb_os: linux
 questdb_arch: x86-64
 questdb_mirror: https://github.com/questdb/questdb/releases/download
@@ -147,3 +147,8 @@ questdb_checksums:
     linux-x86-64: sha256:2548a01aed2b30cb67aaa78f1bcbb49b507c36f9f44b7d39f31e5fce7268ad3a
     # https://github.com/questdb/questdb/releases/download/10.2.0/questdb-10.2.0-rt-windows-x86-64.tar.gz
     windows-x86-64: sha256:22bb3cbb78b9700dd942fb0f0f989c9708092f49a8c52f23068dbc29b2374d72
+  '10.3.0':
+    # https://github.com/questdb/questdb/releases/download/10.3.0/questdb-10.3.0-rt-linux-x86-64.tar.gz
+    linux-x86-64: sha256:d73a8d39d32df61f1a558dd0713d03332b95faca57e32195d0b2fead66e0fb6b
+    # https://github.com/questdb/questdb/releases/download/10.3.0/questdb-10.3.0-rt-windows-x86-64.tar.gz
+    windows-x86-64: sha256:dc3d2daf99e2fe79e06f3a7ff0ab3c745306855a5ee07734aa95f5f19abedc46
